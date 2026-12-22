@@ -1,0 +1,29 @@
+# Secrets & local config
+.env
+.env.*
+!.env.example
+
+# Python & uv
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/
+
+# Local databases & caches
+*.db
+*.sqlite
+*.sqlite3
+
+# Private / large local corpus documents (never commit confidential data!)
+corpus/private/
+*.local.pdf
+
+# OS & editor
+.DS_Store
+.vscode/
+.idea/
